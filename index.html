@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Kowal — Desenvolvedor Android, Web e Analista de Sistemas</title>
+  <meta name="description" content="Rafael Vasconcelos Kowal, o Kowal: desenvolvedor de aplicativos Android, desenvolvedor web e analista de sistemas. Programa desde 2002 e está na Casa Publicadora Brasileira desde 2010. Cofundador da Elaborar 3D.">
+  <meta name="author" content="Rafael Vasconcelos Kowal">
+  <link rel="canonical" href="https://kowal.com.br/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://kowal.com.br/">
+  <meta property="og:title" content="Kowal — Desenvolvedor Android, Web e Analista de Sistemas">
+  <meta property="og:description" content="Desenvolvedor na Casa Publicadora Brasileira desde 2010. Apps Android, sistemas web e análise de sistemas.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rafael Vasconcelos Kowal",
+    "alternateName": "Kowal",
+    "url": "https://kowal.com.br/",
+    "email": "mailto:rafael@kowal.com.br",
+    "sameAs": [
+      "https://wa.me/5515981487158",
+      "https://t.me/RafaelKowal",
+      "https://www.instagram.com/rafaelkowal/",
+      "https://www.linkedin.com/in/rafaelkowal/"
+    ],
+    "jobTitle": "Desenvolvedor Android, Desenvolvedor Web e Analista de Sistemas",
+    "worksFor": [
+      {
+        "@type": "Organization",
+        "name": "Casa Publicadora Brasileira",
+        "url": "https://www.cpb.com.br/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Elaborar 3D",
+        "url": "https://www.elaborar3d.com.br/"
+      }
+    ],
+    "knowsAbout": ["Android", "Desenvolvimento Web", "Análise de Sistemas", "Impressão 3D"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Kowal — início">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M10 8v16M10 16l9-8M13.5 13l6.5 11" /></svg>
+        <span>kowal</span>
+      </a>
+      <nav aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">O que faço</a></li>
+          <li><a href="#trajetoria">Trajetória</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#hobbies">Hobbies</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small" href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="topo">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Programando desde 2002</p>
+          <h1>Olá, eu sou <span class="accent">Kowal</span>.</h1>
+          <p class="lead">
+            Programo desde 2002. Desenvolvo <strong>aplicativos Android</strong>, construo <strong>sistemas web</strong>
+            e transformo necessidades em soluções como <strong>analista de sistemas</strong>.
+            Há <span data-years-since="2010">16</span> anos faço parte do time de desenvolvimento da
+            <strong>Casa Publicadora Brasileira</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#contato">Vamos conversar</a>
+            <a class="btn btn-ghost" href="#trajetoria">Ver trajetória</a>
+          </div>
+        </div>
+
+        <figure class="code-card" aria-label="Perfil em código Kotlin">
+          <div class="code-card-bar" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <em>Kowal.kt</em>
+          </div>
+<pre><code><span class="k">data class</span> <span class="t">Dev</span>(
+  <span class="k">val</span> nome: <span class="t">String</span>,
+  <span class="k">val</span> apelido: <span class="t">String</span>,
+  <span class="k">val</span> papeis: <span class="t">List</span>&lt;<span class="t">String</span>&gt;,
+  <span class="k">val</span> empresa: <span class="t">String</span>,
+  <span class="k">val</span> codandoDesde: <span class="t">Int</span>,
+  <span class="k">val</span> hobbies: <span class="t">List</span>&lt;<span class="t">String</span>&gt;
+)
+
+<span class="k">val</span> kowal = <span class="t">Dev</span>(
+  nome         = <span class="s">"Rafael Vasconcelos Kowal"</span>,
+  apelido      = <span class="s">"Kowal"</span>,
+  papeis       = <span class="f">listOf</span>(
+    <span class="s">"Android Developer"</span>,
+    <span class="s">"Web Developer"</span>,
+    <span class="s">"Analista de Sistemas"</span>
+  ),
+  empresa      = <span class="s">"Casa Publicadora Brasileira"</span>,
+  codandoDesde = <span class="n">2002</span>,
+  hobbies      = <span class="f">listOf</span>(<span class="s">"Donkey Kong"</span>, <span class="s">"Impressão 3D"</span>)
+)<span class="caret" aria-hidden="true"></span></code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="stats" aria-label="Destaques">
+      <div class="container stats-grid">
+        <div class="stat reveal">
+          <strong><span data-years-since="2002">24</span>+</strong>
+          <span class="stat-label">anos programando</span>
+        </div>
+        <div class="stat reveal">
+          <strong><span data-years-since="2010">16</span></strong>
+          <span class="stat-label">anos na Casa Publicadora Brasileira</span>
+        </div>
+        <div class="stat reveal">
+          <strong>3D</strong>
+          <span class="stat-label">cofundador da Elaborar 3D</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container about-grid">
+        <div class="section-head reveal">
+          <p class="kicker">01 — Sobre</p>
+          <h2>Rafael Vasconcelos Kowal, <br>mas pode me chamar de Kowal.</h2>
+        </div>
+        <div class="prose reveal">
+          <p>
+            Escrevo código desde <strong>2002</strong>, quando criamos o site de um grupo de
+            amigos. Foi ali que a curiosidade virou profissão.
+          </p>
+          <p>
+            Desde 2010 sou desenvolvedor na <strong>Casa Publicadora Brasileira</strong>, onde
+            construí uma carreira de mais de uma década e meia.
+          </p>
+          <p>
+            Meu trabalho passa por todas as etapas de um produto digital: entender o problema,
+            analisar e modelar o sistema, desenvolver aplicativos Android e aplicações web,
+            e manter tudo funcionando bem em produção.
+          </p>
+          <p>
+            Fora do código, sou fã de video games (principalmente <strong>Donkey Kong</strong>) e
+            de impressão 3D, paixão que virou a <strong>Elaborar 3D</strong>, empresa que fundei
+            com minha esposa, Timna Leticia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section section-alt" id="servicos">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">02 — O que faço</p>
+          <h2>Do requisito ao app na mão do usuário.</h2>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>
+            </div>
+            <h3>Aplicativos Android</h3>
+            <p>Desenvolvimento de apps nativos com foco em desempenho, usabilidade e boas práticas da plataforma.</p>
+            <ul class="tags"><li>Kotlin</li><li>Java</li><li>Jetpack</li><li>Material</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M8.5 13.5 6.5 15l2 1.5M15.5 13.5l2 1.5-2 1.5"/></svg>
+            </div>
+            <h3>Desenvolvimento Web</h3>
+            <p>Sites, sistemas e APIs responsivos, acessíveis e rápidos, do front-end ao back-end.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>APIs</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><path d="M6.5 10v4.5a3 3 0 0 0 3 3H14M17.5 14V9.5a3 3 0 0 0-3-3H10"/></svg>
+            </div>
+            <h3>Análise de Sistemas</h3>
+            <p>Levantamento de requisitos, modelagem de dados e processos, e arquitetura de soluções.</p>
+            <ul class="tags"><li>Requisitos</li><li>Modelagem</li><li>Banco de dados</li><li>Arquitetura</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section class="section" id="trajetoria">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">03 — Trajetória</p>
+          <h2>De um site entre amigos até aqui.</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-date">Atualmente</span>
+            <div>
+              <h3>Cofundador</h3>
+              <p class="timeline-org"><a href="https://www.elaborar3d.com.br/" rel="noopener" target="_blank">Elaborar 3D</a></p>
+              <p>
+                Empresa de impressão 3D fundada ao lado da minha esposa, Timna Leticia, unindo
+                tecnologia, design e um hobby que levamos a sério.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-date">2010 — hoje</span>
+            <div>
+              <h3>Desenvolvedor</h3>
+              <p class="timeline-org"><a href="https://www.cpb.com.br/" rel="noopener" target="_blank">Casa Publicadora Brasileira</a></p>
+              <p>
+                Desenvolvimento de aplicativos Android, sistemas web e análise de sistemas para
+                uma das maiores editoras do Brasil. Atuação em projetos internos e produtos
+                digitais voltados ao público.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-date">2002</span>
+            <div>
+              <h3>Primeiras linhas de código</h3>
+              <p class="timeline-org">Site de um grupo de amigos</p>
+              <p>
+                Onde tudo começou: criamos juntos o site da nossa turma, e eu descobri que
+                gostava de programar.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">04 — Stack</p>
+          <h2>Ferramentas do dia a dia.</h2>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-group reveal">
+            <h3>Mobile</h3>
+            <ul class="tags tags-lg"><li>Kotlin</li><li>Java</li><li>Android SDK</li><li>Jetpack Compose</li><li>Android Studio</li></ul>
+          </div>
+          <div class="stack-group reveal">
+            <h3>Web</h3>
+            <ul class="tags tags-lg"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>PHP</li></ul>
+          </div>
+          <div class="stack-group reveal">
+            <h3>Dados &amp; Ferramentas</h3>
+            <ul class="tags tags-lg"><li>SQL</li><li>MySQL</li><li>Git</li><li>REST</li><li>Firebase</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBBIES -->
+    <section class="section" id="hobbies">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">05 — Além do código</p>
+          <h2>Barris, bananas e filamento.</h2>
+        </div>
+        <div class="hobbies-grid">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 0 1 4.9 6l-.6 3a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-2 2.2A2.5 2.5 0 0 1 2.7 17l-.6-3A5 5 0 0 1 7 8Z"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18 13.5h.01"/></svg>
+            </div>
+            <h3>Video games</h3>
+            <p>
+              Jogador de longa data, com um carinho especial por <strong>Donkey Kong</strong>:
+              dos barris do arcade às aventuras na selva.
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 3h16v4H4zM9 7v3l3 2 3-2V7M12 12v2"/><path d="M6 21h12M8 21l1.5-5h5L16 21"/></svg>
+            </div>
+            <h3>Impressão 3D</h3>
+            <p>
+              Da modelagem à peça pronta: transformar ideias em objetos físicos, camada por
+              camada.
+            </p>
+          </article>
+          <a class="feature reveal" href="https://www.elaborar3d.com.br/" rel="noopener" target="_blank">
+            <span class="feature-kicker">Cofundador</span>
+            <strong class="feature-title">Elaborar 3D</strong>
+            <span class="feature-text">
+              O hobby virou negócio: fundei a Elaborar 3D junto com minha esposa,
+              Timna Leticia.
+            </span>
+            <span class="feature-link">elaborar3d.com.br <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section-alt contact" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="kicker">06 — Contato</p>
+          <h2>Tem um projeto ou uma ideia?</h2>
+          <p class="lead">
+            Me chame no canal que preferir ou mande uma mensagem pelo formulário.
+            Respondo assim que possível.
+          </p>
+
+          <ul class="channels">
+            <li>
+              <a class="channel channel-whatsapp" href="https://wa.me/5515981487158" rel="me noopener" target="_blank">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 4.8 16.6A8.5 8.5 0 1 1 8 19.6Z"/><path d="M9 8.5c0 3.5 2.6 6.5 6.4 6.6l.9-1.6-2-1-1 .9a4.6 4.6 0 0 1-2.4-2.4l.9-1-1-2-1.5.9Z"/></svg>
+                <span><strong>WhatsApp</strong><small>(15) 98148-7158</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel channel-telegram" href="https://t.me/RafaelKowal" rel="me noopener" target="_blank">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.5 11l6.5 2.5L18 7l-6.5 8 6 5.5Z"/><path d="m9 13.5.5 6 2.5-4"/></svg>
+                <span><strong>Telegram</strong><small>@RafaelKowal</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel channel-instagram" href="https://www.instagram.com/rafaelkowal/" rel="me noopener" target="_blank">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7h.01"/></svg>
+                <span><strong>Instagram</strong><small>@rafaelkowal</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel channel-linkedin" href="https://www.linkedin.com/in/rafaelkowal/" rel="me noopener" target="_blank">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5h.01M12 17v-6M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>
+                <span><strong>LinkedIn</strong><small>in/rafaelkowal</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel" href="mailto:rafael@kowal.com.br">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                <span><strong>E-mail</strong><small>rafael@kowal.com.br</small></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/rafael@kowal.com.br" method="POST" aria-labelledby="form-title">
+          <h3 id="form-title">Envie uma mensagem</h3>
+
+          <input type="hidden" name="_subject" value="Nova mensagem pelo site kowal.com.br">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://kowal.com.br/?enviado=1#contato">
+          <div class="honeypot" aria-hidden="true">
+            <label for="f-honey">Não preencha este campo</label>
+            <input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="f-nome">Nome <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="f-nome" name="nome" autocomplete="name" maxlength="100" required enterkeyhint="next" data-error="f-nome-error">
+            <p id="f-nome-error" class="error-msg"><span role="img" aria-label="Erro">!</span> Informe seu nome.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-email">E-mail <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="f-email" name="email" autocomplete="email" maxlength="150" required autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" data-error="f-email-error">
+            <p id="f-email-error" class="error-msg"><span role="img" aria-label="Erro">!</span> Informe um e-mail no formato voce@exemplo.com.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-mensagem">Mensagem <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="f-mensagem" name="mensagem" rows="5" maxlength="3000" required data-error="f-mensagem-error"></textarea>
+            <p id="f-mensagem-error" class="error-msg"><span role="img" aria-label="Erro">!</span> Escreva sua mensagem.</p>
+          </div>
+
+          <button class="btn" type="submit">Enviar mensagem</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="ano">2026</span> Rafael Vasconcelos Kowal</p>
+      <p><a href="https://kowal.com.br/">kowal.com.br</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
