@@ -347,12 +347,12 @@
 
     <!-- CONTATO -->
     <section class="section contact" id="contato">
-      <div class="container contact-grid">
+      <div class="container">
         <div class="contact-info reveal">
           <p class="kicker">07 — Contato</p>
           <h2>Tem um projeto ou uma ideia?</h2>
           <p class="lead">
-            Me chame no canal que preferir ou mande uma mensagem pelo formulário.
+            Me chame no canal que preferir.
             Respondo assim que possível.
           </p>
 
@@ -389,40 +389,6 @@
             </li>
           </ul>
         </div>
-
-        <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/rafael@kowal.com.br" method="POST" aria-labelledby="form-title">
-          <h3 id="form-title">Envie uma mensagem</h3>
-
-          <input type="hidden" name="_subject" value="Nova mensagem pelo site kowal.com.br">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://kowal.com.br/?enviado=1#contato">
-          <div class="honeypot" aria-hidden="true">
-            <label for="f-honey">Não preencha este campo</label>
-            <input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off">
-          </div>
-
-          <div class="field">
-            <label for="f-nome">Nome <span class="req" aria-hidden="true">*</span></label>
-            <input type="text" id="f-nome" name="nome" autocomplete="name" maxlength="100" required enterkeyhint="next" data-error="f-nome-error">
-            <p id="f-nome-error" class="error-msg"><span role="img" aria-label="Erro">!</span> Informe seu nome.</p>
-          </div>
-
-          <div class="field">
-            <label for="f-email">E-mail <span class="req" aria-hidden="true">*</span></label>
-            <input type="email" id="f-email" name="email" autocomplete="email" maxlength="150" required autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" data-error="f-email-error">
-            <p id="f-email-error" class="error-msg"><span role="img" aria-label="Erro">!</span> Informe um e-mail no formato voce@exemplo.com.</p>
-          </div>
-
-          <div class="field">
-            <label for="f-mensagem">Mensagem <span class="req" aria-hidden="true">*</span></label>
-            <textarea id="f-mensagem" name="mensagem" rows="5" maxlength="3000" required data-error="f-mensagem-error"></textarea>
-            <p id="f-mensagem-error" class="error-msg"><span role="img" aria-label="Erro">!</span> Escreva sua mensagem.</p>
-          </div>
-
-          <button class="btn" type="submit">Enviar mensagem</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
