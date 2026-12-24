@@ -755,6 +755,7 @@ a { color: inherit; }
   border-radius: 14px;
   text-decoration: none;
 }
+a.soon { border-color: var(--accent); }
 .soon svg { flex: none; width: 28px; height: 28px; fill: currentColor; }
 .soon span { display: grid; line-height: 1.25; }
 .soon small { color: var(--muted); font-size: 0.8rem; }
